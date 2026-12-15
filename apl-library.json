@@ -1,0 +1,20 @@
+{
+  "name": "mixbox",
+  "package": "mixbox",
+  "version": "1.0.0",
+  "title": "مكتبة mixbox للغة APL",
+  "description": "مكتبة mixbox للغة APL. كلمات عربية للغة APL تلف حزمة mixbox.",
+  "entry": "mixbox_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mixbox"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mixbox"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mixbox"
+}
